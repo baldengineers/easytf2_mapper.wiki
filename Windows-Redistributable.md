@@ -2,6 +2,8 @@
 
 ## These do not require any version of Python installed, or any of the required modules.
 
+### the latest .zip redist can also be found in the /latestwinredist folder of the master branch.
+
 BETA 1.0.0: 
 
 -Google Drive: https://drive.google.com/open?id=0B0SIyq2R_iJVQWRpSHpBM0YwZE0
