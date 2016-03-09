@@ -3,7 +3,5 @@
 ## These do not require any version of Python installed, or any of the required modules.
 
 BETA 1.0.0: 
-
-    Google Drive: https://drive.google.com/open?id=0B0SIyq2R_iJVQWRpSHpBM0YwZE0
-
-    Dropbox: https://www.dropbox.com/s/159jh11r0vscosu/easytf2mapper_b1-0-0.zip?dl=0
+-Google Drive: https://drive.google.com/open?id=0B0SIyq2R_iJVQWRpSHpBM0YwZE0
+-Dropbox: https://www.dropbox.com/s/159jh11r0vscosu/easytf2mapper_b1-0-0.zip?dl=0
