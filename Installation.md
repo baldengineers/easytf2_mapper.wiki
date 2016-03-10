@@ -5,3 +5,7 @@ To use this method, you will need Python 3.4 or greater, and two extra modules. 
 To use this method, all you need to have is the Windows operating system. Find a copy of the windows redistrutable at one of the sources [here](https://github.com/baldengineers/easytf2_mapper/wiki/Windows-Redistributable), and download the zip. Unzip the zip, and run the main executable (EasyTF2Mapper.exe).
 
 If any of these methods of redistributing does not work for you, send the team an email at toadsrc@gmail.com.
+
+~~~~~~~~~~~~~
+
+After installing, read up on [this tutorial](https://github.com/baldengineers/easytf2_mapper/wiki/Tutorial)
