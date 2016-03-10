@@ -6,6 +6,6 @@ To use this method, all you need to have is the Windows operating system. Find a
 
 If any of these methods of redistributing does not work for you, send the team an email at toadsrc@gmail.com.
 
-~~~~~~~~~~~~~
+---
 
 After installing, read up on [this tutorial](https://github.com/baldengineers/easytf2_mapper/wiki/Tutorial)
