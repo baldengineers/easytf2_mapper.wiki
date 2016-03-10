@@ -1,5 +1,5 @@
 #Welcome to the Easy TF2 Mapper wiki!
 
-On the pages here, you'll find instructions and the sort. Submit your bugs and look at the FAQ for help.
+On the pages here, you'll find instructions and the sort. Submit your bugs and look at the FAQ for help. Check out all the pages here, and you'll probably have lots of questions answered.
 
 _(wiki and product are not finished)_
