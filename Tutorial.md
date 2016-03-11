@@ -12,7 +12,11 @@ The options menu also has 3 functions; change skybox, change grid size, and remo
 The create menu has one function; createPrefab. Probably the buggiest part of the program, it takes a .vmf and makes it into a prefab, and adds it to the list. Creating a prefab works as follows: 
 
 1. Prefab Text
-> Enter the name of the prefab as it will appear in the prefab list on the right.
+> Enter the name of the prefab as it will appear in the prefab list on the right.\
+> lol
+> woah
+> cool
+> rad
 2. Prefab Name
 > Enter the filename of the prefab. No spaces allowed.
 3. VMF File
