@@ -9,6 +9,17 @@ On the top bar are three menus; the file menu, options menu, and create menu. Th
 
 The options menu also has 3 functions; change skybox, change grid size, and remove prefabs. A user shouldn't use the remove prefab unless they make a prefab that they want removed, as it deletes prefabs from the end of the list of prefabs. The changing of the grid size function changes the grid (and removes all prefabs), which is what the user is prompted with at launch. The "change skybox" function brings up the skybox window. When you select a skybox, it won't do anything, but the skybox you selected will be the one the map uses, unless you change it.
 
-The create menu has one function; createPrefab. Probably the buggiest part of the program, it takes a .vmf and makes it into a prefab, and adds it to the list. This only takes effect on restart of the program, so after creating your prefab, restart if you want to use it. In addition, for the prefab a user creates to work, it needs to fit a certain formatting in hammer. It needs to be in the lower right quadrant, 512x512, and has one point touching the origin. For the ground to fit in, it should be 64 hu (hammer units) high, from z = 0 to z = 64. Making the ground prefab bigger than 512x512x64 will look poor, and possibly not work. It is okay for geometry and entities to protrude out from that invisible 512x512 square, but they may conflict with other prefabs. I would recommend not using (or tentatively using) it until better documentation/a tutorial is provided.  
+The create menu has one function; createPrefab. Probably the buggiest part of the program, it takes a .vmf and makes it into a prefab, and adds it to the list. Creating a prefab works as follows: 
 
-C
+1. Prefab Text
+> Enter the name of the prefab as it will appear in the prefab list on the right.
+2. Prefab Name
+> Enter the filename of the prefab. No spaces allowed.
+3. VMF File
+> The vmf file for the prefab (exported from hammer)
+4. Icon
+> The jpg file containing the icon as it will appear in the prefab list on the right.
+5. Make Rotations
+> Check this if you would like to create rotated version of the prefab.
+
+This only takes effect on restart of the program, so after creating your prefab, restart if you want to use it. In addition, for the prefab a user creates to work, it needs to fit a certain formatting in hammer. It needs to be in the lower right quadrant, 512x512, and has one point touching the origin. For the ground to fit in, it should be 64 hu (hammer units) high, from z = 0 to z = 64. Making the ground prefab bigger than 512x512x64 will look poor, and possibly not work. It is okay for geometry and entities to protrude out from that invisible 512x512 square, but they may conflict with other prefabs. I would recommend not using (or tentatively using) it until better documentation/a tutorial is provided.
