@@ -11,19 +11,15 @@ The options menu also has 3 functions; change skybox, change grid size, and remo
 
 The create menu has one function; createPrefab. Probably the buggiest part of the program, it takes a .vmf and makes it into a prefab, and adds it to the list. Creating a prefab works as follows: 
 
-1. Prefab Text
-> Enter the name of the prefab as it will appear in the prefab list on the right.\
-> lol
-> woah
-> cool
-> rad
-2. Prefab Name
+1. __Prefab Text__
+> Enter the name of the prefab as it will appear in the prefab list on the right.
+2. __Prefab Name__
 > Enter the filename of the prefab. No spaces allowed.
-3. VMF File
+3. __VMF File__
 > The vmf file for the prefab (exported from hammer)
-4. Icon
+4. __Icon__
 > The jpg file containing the icon as it will appear in the prefab list on the right.
-5. Make Rotations
+5. __Make Rotations__
 > Check this if you would like to create rotated version of the prefab.
 
 This only takes effect on restart of the program, so after creating your prefab, restart if you want to use it. In addition, for the prefab a user creates to work, it needs to fit a certain formatting in hammer. It needs to be in the lower right quadrant, 512x512, and has one point touching the origin. For the ground to fit in, it should be 64 hu (hammer units) high, from z = 0 to z = 64. Making the ground prefab bigger than 512x512x64 will look poor, and possibly not work. It is okay for geometry and entities to protrude out from that invisible 512x512 square, but they may conflict with other prefabs. I would recommend not using (or tentatively using) it until better documentation/a tutorial is provided.
