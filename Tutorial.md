@@ -26,4 +26,4 @@ This only takes effect on restart of the program, so after creating your prefab,
 
 ### Levels and Saves
 
-In the file menu, there are "LOAD" and "SAVE" buttons, which do pretty much what you'd expect. There are also levels, which essentially make it a giant 512*512*512 based cube. The current level can be changed by clicking the big "Level:" button.
+In the file menu, there are "LOAD" and "SAVE" buttons, which do pretty much what you'd expect. There are also levels, which essentially make it a giant 512x512x512 based cube. The current level can be changed by clicking the big "Level:" button.
