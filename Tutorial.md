@@ -1,6 +1,6 @@
 Once you load up the program for the first time, you'll be prompted to check out the wiki for some tutorials and bugfixes. Here's the tutorial, at least a set of basic instructions:
 # Tutorial
-After you close the window that prompts you to go here, you'll see another popup, this time asking for a grid size. For every 1 square, it's 512*512 hammer units, so imagine the size you want divided by 512 when you input these _integers_. For reference, the average playermodel height is around 80-100 hammer units. A good test is to just make a 3x3 grid and test out how the program works.
+After you close the window that prompts you to go here, you'll see another popup, this time asking for a grid size. For every 1 square, it's 512*512 hammer units, so imagine the size you want divided by 512 when you input these _integers_. For reference, the average playermodel height is around 80-100 hammer units. A good test is to just make a 3x3 grid and test out how the program works. You will also see something asking for the height: this means how many levels it will have. Really, it only needs 1 for most cases, as transportation between levels isn't exactly smooth yet.
 
 In the program, you'll see a grid of buttons, some rotation icons, and a list of the prefabs, as well as a popup asking for the skybox. You don't really need to choose a skybox for your first test. Choose the prefab you want on the list, and click the grid button where you want it. Once you choose a prefab, you'll see the current prefab and rotation between the rotation icons. Rotate it how you want, and then place it. Don't want a prefab in a slot? Either overwrite it or Ctrl+Click it to remove anything from the slot entirely.
 
@@ -23,3 +23,7 @@ The create menu has one function; createPrefab. Probably the buggiest part of th
 > Check this if you would like to create rotated version of the prefab.
 
 This only takes effect on restart of the program, so after creating your prefab, restart if you want to use it. In addition, for the prefab a user creates to work, it needs to fit a certain formatting in hammer. It needs to be in the lower right quadrant, 512x512, and has one point touching the origin. For the ground to fit in, it should be 64 hu (hammer units) high, from z = 0 to z = 64. Making the ground prefab bigger than 512x512x64 will look poor, and possibly not work. It is okay for geometry and entities to protrude out from that invisible 512x512 square, but they may conflict with other prefabs. I would recommend not using (or tentatively using) it until better documentation/a tutorial is provided.
+
+### Levels and Saves
+
+In the file menu, there are "LOAD" and "SAVE" buttons, which do pretty much what you'd expect. There are also levels, which essentially make it a giant 512*512*512 based cube. The current level can be changed by clicking the big "Level:" button.
