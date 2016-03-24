@@ -1,7 +1,7 @@
 When using rotated rotated prefabs, you may get geometry with stretched out textures, like this:
 ![stretched texture bug](http://i.imgur.com/oIdBMop.png)
 
-This will cause the lighting in the map to become broken, as well as look ugly from any standpoint. However, this can be manually, yet easily fixed. The first step is to select everything in your map. Do this by dragging a selection over everything in the overhead grid, like this:
+This will cause the lighting in the map to become broken, as well as look ugly from any standpoint. However, this can be manually, yet easily fixed. The first step is to select everything in your map. Do this by dragging a selection over everything in the overhead (DEFAULT TOP RIGHT) grid, like this:
 
 ![select everything from overhead view](http://i.imgur.com/VJHHldR.png)
 
