@@ -6,7 +6,7 @@
 
 LATE BETA 2.5.0:
 
--Google Drive: https://drive.google.com/open?id=0B0SIyq2R_iJVUFdxY19UbFBsUG8
+-Google Drive: https://drive.google.com/open?id=0B0SIyq2R_iJVSXJJa0xLUi1mX2s
 
 -Dropbox: https://www.dropbox.com/s/l57nimirz0wwcry/easytf2mapper_b2-5-0.zip?dl=0
 
