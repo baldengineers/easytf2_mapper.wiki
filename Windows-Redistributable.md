@@ -4,7 +4,13 @@
 
 ### the latest .zip redist can also be found in the /latestwinredist folder of the master branch.
 
-LATE BETA 2.5.5 (latest stable):
+LATE BETA 2.6.0 (latest stable):
+
+-Google Drive: https://drive.google.com/open?id=0B0SIyq2R_iJVT3JvNlJmdnBzREE
+
+-Dropbox: https://www.dropbox.com/s/h2u4fo53ko7xeu6/easytf2mapper_b2-6-0.zip?dl=0
+
+LATE BETA 2.5.5:
 
 -Google Drive: https://drive.google.com/open?id=0B0SIyq2R_iJVcFIyZDR3VktyNkE
 
