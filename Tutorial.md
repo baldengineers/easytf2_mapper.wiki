@@ -36,4 +36,6 @@ The updater is an external program that is in the main folder of the program. It
 
 ### More info:
 
+Don't know what to do? Send an email to toadsrc@gmail.com, add us on [steam](http://tf2mapper.com/index.html#steam) or check out the readme, here: 
+
 https://github.com/baldengineers/easytf2_mapper/blob/master/README.md
