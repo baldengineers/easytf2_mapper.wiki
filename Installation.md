@@ -4,6 +4,9 @@ To use this method, you will need Python 3.4 or greater, and two extra modules. 
 # Option 2: Windows Executable.
 To use this method, all you need to have is the Windows operating system. Find a copy of the windows redistrutable at one of the sources [here](https://github.com/baldengineers/easytf2_mapper/wiki/Windows-Redistributable), and download the zip. Unzip the zip, and run the main executable (EasyTF2Mapper.exe).
 
+# Option 3: Windows Installer.
+The installer can be found here: http://tf2mapper.com/files/updater.exe . You will need to place this in an empty folder of your choosing, and run it as an administrator. This will install the latest version of the program into that folder, and can also be used to update the program. Be warned; this will remove all custom prefabs. To save prefabs, export the prefab using the create prefab menu and put the zip somewhere you can access later.
+
 If any of these methods of redistributing does not work for you, send the team an email at toadsrc@gmail.com.
 
 ---
