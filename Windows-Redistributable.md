@@ -4,7 +4,7 @@
 
 ### the latest .zip redist can also be found in the /latestwinredist folder of the master branch.
 
-LATE BETA 2.8.0 (latest):
+LATE BETA 2.8.0 (latest, broken):
 
 -Google Drive: https://drive.google.com/open?id=0B0SIyq2R_iJVYTdYR1lSTXpfZlk
 
