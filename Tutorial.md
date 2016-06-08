@@ -1,6 +1,7 @@
 Once you load up the program for the first time, you'll be prompted to check out the wiki for some tutorials and bugfixes. Here's the tutorial, at least a set of basic instructions:
 
-_here is an alternate video tutorial: https://www.youtube.com/watch?v=MDUSwz-WLFg _
+here is an alternate video tutorial: https://www.youtube.com/watch?v=MDUSwz-WLFg
+
 # Tutorial
 After you close the window that prompts you to go here, you'll see another popup, this time asking for a grid size. For every 1 square, it's 512x512 hammer units, so imagine the size you want divided by 512 when you input these _integers_. For reference, the average playermodel height is around 80-100 hammer units. A good test is to just make a 3x3 grid and test out how the program works. You will also see something asking for the height: this means how many levels it will have. Really, it only needs 1 for most cases, as transportation between levels isn't exactly smooth yet. Each level is 448 hammer units tall, as each square in the grid is 512x512 units wide and long.
 
