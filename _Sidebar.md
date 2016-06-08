@@ -1,1 +1,1 @@
-Currently In: __v2.8.5__
+Currently In: __release v1.0.0__
