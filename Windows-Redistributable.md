@@ -3,8 +3,15 @@
 ## These do not require any version of Python installed, or any of the required modules.
 
 ### the latest .zip redist can also be found in the /latestwinredist folder of the master branch.
+### all dropbox files except from 1.0.1 and above do not work!
 
-Release 1.0.0 (latest, untested):
+Release 1.0.1 (latest, untested):
+
+-Dropbox: https://www.dropbox.com/s/dw2oyx6du7fp4af/easytf2mapper_r1-0-1.zip?dl=0
+
+-Google Drive: https://drive.google.com/open?id=0B0SIyq2R_iJValBPU2lsWHFGVGc
+
+Release 1.0.0:
 
 -Google Drive: https://drive.google.com/open?id=0B0SIyq2R_iJVMldFRS01dk92M0k
 
