@@ -5,11 +5,11 @@
 ### the latest .zip redist can also be found in the /latestwinredist folder of the master branch.
 ### all dropbox files except from 1.0.1 and above do not work!
 
-Release 1.0.1 (latest, levels broken):
+Release 1.0.2 (latest):
 
--Dropbox: https://www.dropbox.com/s/dw2oyx6du7fp4af/easytf2mapper_r1-0-1.zip?dl=0
+-Dropbox: https://www.dropbox.com/s/m8ut2dop06ahipd/EasyTF2Mapper_r1-0-2.zip?dl=0
 
--Google Drive: https://drive.google.com/open?id=0B0SIyq2R_iJValBPU2lsWHFGVGc
+-Google Drive: https://drive.google.com/file/d/0B0SIyq2R_iJVSm9RZVZycHg2eUU
 
 Release 1.0.0:
 
