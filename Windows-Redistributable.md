@@ -5,7 +5,7 @@
 ### the latest .zip redist can also be found in the /latestwinredist folder of the master branch.
 ### all dropbox files except from 1.0.1 and above do not work!
 
-Release 1.0.1 (latest, untested):
+Release 1.0.1 (latest, levels broken):
 
 -Dropbox: https://www.dropbox.com/s/dw2oyx6du7fp4af/easytf2mapper_r1-0-1.zip?dl=0
 
