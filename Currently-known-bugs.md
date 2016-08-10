@@ -1,1 +1,1 @@
-* When creating prefabs that have entities, some brackets may be cut off from the end of an entity segment. It is caused by an error in createPrefab, and will be taken care of before the next release.
+* level changing does not work in 1.0.1
